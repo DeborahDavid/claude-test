@@ -1,0 +1,19 @@
+[project]
+name = "habit-tracker"
+version = "0.1.0"
+description = "Terminal-based habit tracker with Rich UI"
+requires-python = ">=3.12"
+dependencies = [
+    "rich>=13.0",
+    "typer>=0.9",
+]
+
+[project.scripts]
+habits = "tracker:app"
+
+[tool.setuptools]
+py-modules = ["tracker"]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
