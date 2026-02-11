@@ -1,0 +1,7 @@
+__pycache__/
+*.egg-info/
+dist/
+build/
+*.pyc
+data.json
+habits_export.csv
